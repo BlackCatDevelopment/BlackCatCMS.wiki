@@ -22,7 +22,7 @@ Modules can include Helper classes directly or by using the new core method $wb-
 
 # Available classes
 
-* LEPTON_Helper_Addons
+* [LEPTON_Helper_Addons](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Class-LEPTON_Helper_Addons)
 * LEPTON_Helper_Array
 * LEPTON_Helper_Directory
 * LEPTON_Helper_DropLEP
