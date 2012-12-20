@@ -14,11 +14,11 @@ Modules can include Helper classes directly or by using the new core method $wb-
 
 # Namespace
 
-LEPTON_Helper_*
+> LEPTON_Helper_*
 
 # Folder
 
-<LEPTON>/framework/LEPTON/Helper/*
+> <LEPTON>/framework/LEPTON/Helper/*
 
 # Available classes
 
