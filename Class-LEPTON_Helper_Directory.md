@@ -55,10 +55,10 @@ Scans directory different ways.
 
 ### Synopsis
 
-`$dir->scanDirectory( 
-    ''String'' $dir
-    [, ''Boolean'' $with_files[, ''Boolean'' $files_only[, ''String'' $remove_prefix[, ''Array'' $suffixes 
-    [, ''Array'' $skip_dirs ]]]]] 
+`$dir->scanDirectory(   
+    ''String'' $dir   
+    [, ''Boolean'' $with_files[, ''Boolean'' $files_only[, ''String'' $remove_prefix[, ''Array'' $suffixes    
+    [, ''Array'' $skip_dirs ]]]]]    
 )`
 
 ### Params
