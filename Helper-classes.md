@@ -18,7 +18,7 @@ Modules can include Helper classes directly or by using the new core method $wb-
 
 # Folder
 
-> <LEPTON>/framework/LEPTON/Helper/*
+> [LEPTON install dir]/framework/LEPTON/Helper/*
 
 # Available classes
 
