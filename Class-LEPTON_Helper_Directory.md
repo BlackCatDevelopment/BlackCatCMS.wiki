@@ -78,45 +78,52 @@ $dir->scanDirectory( ''String'' $dir[, ''Boolean'' $with_files[, ''Boolean'' $fi
  
 ## $dir->setPrefix()
 
-Wird verwendet, wenn der Parameter $remove_prefix nicht angegeben wird; Default: leer
-Synopsis
+Allows to set a default for scanDirectory() param $remove_prefix. Default: _empty_
 
-$dir->setPrefix( '/path/to/remove' );
+### Synopsis
 
-$dir->setRecursion()
+`$dir->setPrefix( '/path/to/remove' );`
 
-Bestimmt, ob scanDirectory() rekursiv arbeitet (true) oder nicht (false); Default: true
-Synopsis
+## $dir->setRecursion()
 
-$dir->setRecursion(false);
+Allows to activate / de-activate recursion for scanDirectory(). Default: true
 
-$dir->setSkipDirs()
+### Synopsis
 
-Setzt die Liste der Verzeichnisse, die übersprungen werden, wenn der Parameter $skip_dirs weggelassen wird; Default: leer (leeres Array)
-Synopsis
+`$dir->setRecursion(false);`
 
-$dir->setSkipDirs( array( '/abs/path/to/languages' ) );
+## $dir->setSkipDirs()
 
-$dir->setSkipFiles($files)
+Allows to set a default list of directory names to skip. Will be used if $skip_dirs param is empty. Default: _empty_
 
-Setzt die Liste der Dateien, die übersprungen werden, wenn der Parameter $skip_files weggelassen wird. Default: leer (leeres Array)
-$dir->setSuffixFilter()
+### Synopsis
 
-Wird verwendet, wenn der Paramter $suffixes weggelassen wird; Default: leer (leeres Array)
-Synopsis
+`$dir->setSkipDirs( array( '/abs/path/to/languages' ) );`
 
-$dir->setSuffixFilter( array( 'lte', 'php', 'htt' ) );
+## $dir->setSkipFiles($files)
 
-$dir->removeDirectory()
+Allows to set a default list of files to be skipped. Used if $skip_files param is empty. Default: _empty_
 
-Löscht ein Verzeichnis rekursiv, das heißt, alle Dateien und Unterverzeichnisse. (!!!)
-Synopsis
+## $dir->setSuffixFilter()
 
-$dir->removeDirectory( ''String'' $path )
+Allows to set a default list of file suffixes. Will be used if $suffixes param is empty. Default: _empty_
 
-$dir->is_world_writable()
+### Synopsis
 
-Prüft, ob das angegeben Verzeichnis "world writable" ist. Die Methode sollte etwas zuverlässiger sein als die Standard-Methode is_writable() (diese hat einige bekannte Probleme mit Windows ACLs). Gibt true oder false zurück.
-Synopsis
+`$dir->setSuffixFilter( array( 'lte', 'php', 'htt' ) );`
 
-$dir->is_world_writable( ''String'' $path )
+## $dir->removeDirectory()
+
+Removes a directory and all sub folders and files. (!!!)
+
+### Synopsis
+
+`$dir->removeDirectory( ''String'' $path )`
+
+## $dir->is_world_writable()
+
+Checks if a directory is "world writable". 
+
+### Synopsis
+
+`$dir->is_world_writable( ''String'' $path )`
