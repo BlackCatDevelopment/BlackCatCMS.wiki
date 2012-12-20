@@ -6,7 +6,7 @@ For sorting multi-dimensional arrays. Code based on sort2d().
 
 ### Synopsis
 
-`ArraySort( Array $array, String $index[, String $order[, Boolean $natsort[, Boolean $case_sensitive ] ] ] );`
+`ArraySort( _Array_ $array, _String_ $index[, _String_ $order[, _Boolean_ $natsort[, _Boolean_ $case_sensitive ] ] ] );`
 
 ### Params
 
