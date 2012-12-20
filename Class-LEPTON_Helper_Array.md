@@ -1,6 +1,6 @@
 Convenience methods for array handling.
 
-## $arr->ArraySort(<Array>,<Index>)
+## $arr->ArraySort( Array, Index )
 
 For sorting multi-dimensional arrays. Code based on sort2d().
 
