@@ -47,7 +47,7 @@ Cleans up $path by resolving/removing //, /../ etc.
 ### Params
 
 * $path
-  Path to clean
+    Path to clean
 
 ## $dir->scanDirectory()
 
@@ -60,21 +60,21 @@ $dir->scanDirectory( ''String'' $dir[, ''Boolean'' $with_files[, ''Boolean'' $fi
 ### Params
 
 * $dir
-  Directory where the Scan begins
+    Directory where the Scan begins
 * $with_files
-  Get files (true) or just folders (false); default: false
+    Get files (true) or just folders (false); default: false
 * $files_only
-  Get files only (true); used with $with_files to skip directories; default: false
+    Get files only (true); used with $with_files to skip directories; default: false
 * $remove_prefix
-  String to remove from results. Default: _empty_
+    String to remove from results. Default: _empty_
 * $suffixes
-  May contain a list of file suffixes to scan for. Only used if $with_files is set to true. Please note: There must not be dots in the suffixes!
+    May contain a list of file suffixes to scan for. Only used if $with_files is set to true. Please note: There must not be dots in the suffixes!
 * $skip_dirs
-  May contain a list of sub directories that should be skipped.
-  Example: array( WB_PATH.'/modules/mymodule/languages' )
-  Please note: All paths have to be absolute, NOT relative to $dir!
+    May contain a list of sub directories that should be skipped.
+    Example: array( WB_PATH.'/modules/mymodule/languages' )
+    Please note: All paths have to be absolute, NOT relative to $dir!
 * $skip_files
-  May contain a list of files to be skipped. Will be compared with PATHINFO_FILENAME
+    May contain a list of files to be skipped. Will be compared with PATHINFO_FILENAME
  
 ## $dir->setPrefix()
 
