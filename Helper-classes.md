@@ -1,3 +1,17 @@
+The new Helper classes, introduced with LEPTON v2.0, basically address following tasks:
+
+## Specialization
+
+Every Helper class addresses a very specialized task. For example, there is a Directory Helper providing methods for working with files and folders, or an Upload Helper for easier upload handling.
+
+## API Abstraction
+
+Some classes, like the ZIP Helper, are wrappers around other classes, like PclZip. This allows to use specialized external classes that may be replaced later without changing the API.
+
+## Easier use for modules
+
+Modules can include Helper classes directly or by using the new core method $wb->get_helper(). In combination with the API abstraction mentioned above, this makes it easy to use.
+
 # Namespace
 
 LEPTON_Helper_*
