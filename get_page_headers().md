@@ -120,3 +120,18 @@ There are only two valid values expected as the first level keys: **backend** an
 * file  
     _String_  
     File name without path. If you place your CSS files in a subdirectory ('css', for example), set this to the relative path: 'file' => 'css/print.css'
+
+### Valid keys for 'jquery' subkey
+
+* core  
+    _Boolean_  
+    Load the jQuery Core yes/no. Set to "true" automatically if UI components are listed.
+* ui  
+    _Boolean_  
+    Load the jQuery UI core yes/no. Set to "true" automatically if UI components are listed.
+* theme  
+    _String_  
+    Name of an UI theme (directory name). The directory must exist in _lib_jquery/ui/themes_ and contain a file _jquery-ui.css_. By default, only a theme named "base" exists.
+* ui-effects  
+    _Array_  
+    List of UI components to load. Please regard the correct order!
