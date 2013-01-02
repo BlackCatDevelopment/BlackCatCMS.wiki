@@ -1,6 +1,6 @@
 `get_page_footers()` completely replaces the old method `register_frontend_modfiles_body()`.
 
-Just add the function call directly before the closing </body>-Tag of the template:
+Just add the function call directly before the closing `</body>`-Tag of the template:
 
     <html>
         <head>
