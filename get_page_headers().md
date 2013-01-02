@@ -135,3 +135,14 @@ There are only two valid values expected as the first level keys: **backend** an
 * ui-effects  
     _Array_  
     List of UI components to load. Please regard the correct order!
+
+### Valid keys for 'js' subkey
+
+These are only used in the backend! (This is for BE Themes only)
+
+* all  
+    _Array_  
+    List of Javascripts to be loaded everywhere
+* individual  
+    _Array_  
+    List of Javascripts to be loaded on special backend sections only. See example file above.
