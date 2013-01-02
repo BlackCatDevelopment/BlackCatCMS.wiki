@@ -1,6 +1,6 @@
 `get_page_headers()` completely replaces the old method `register_frontend_modfiles()`. It is defined in `./framework/functions.php`.
 
-Include this call in the <head>-part of the template:
+Include this call in the `<head>`-part of the template:
 
  <html>
    <head>
