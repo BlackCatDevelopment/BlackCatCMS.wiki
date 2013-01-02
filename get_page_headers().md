@@ -44,3 +44,51 @@ The function is downward compatible and automatically loads the following files 
 In addition, every module may deliver a configuration file `headers.inc.php` to define additional header info.
 
 Note: The variable _$current_section_ is set automatically and contains the ID of the current section.
+
+## File headers.inc.php
+
+If you need to load more files than the default to the page header, you may define them in a file called `headers.inc.php`, which is placed in the module or template subdir. (I.e., where the `info.php` is located.) This way, it is also possible to do some checks in advance to load files only if needed to spare bandwidth.
+
+**Example:** The module _MPForm_ includes a popup calender which uses a quite large CSS file. Using an appropriate `headers.inc.php`, it is now possible to check if the calendar is used on the current page, and to only load the CSS if really needed.
+
+The definitions are made as a multidimensional array with name `$mod_headers`. 
+
+**Example:** (taken from Freshcat backend theme)
+
+    $mod_headers = array(
+    	'backend' => array(
+    		'meta' => array(
+    			array(
+    			)
+    		),
+    		'css' => array(
+    			array(
+    				'media'		=> 'screen',
+    				'file'		=> 'css/basic.css'
+    			)
+    		),
+    		'jquery' => array(
+    			array(
+    				'core'			=> true,
+    				'ui'			=> true,
+    				'ui-components'	=> array ( 'widget' , 'mouse', 'position' , 'resizable' , 'sortable' , 'menu' , 'autocomplete' , 'button' , 'dialog' , 'tabs' ),
+    				'ui-effects'	=> array ( 'fade' ),
+    				'all'			=> array ( 'jquery.highlight', 'jquery.cookies', 'tag-it', 'jquery.form' , 'jquery.livesearch' , 'jquery.smarttruncation' )
+    			)
+    		),
+    		'js' => array(
+    			array(
+    				'all'			=> array( 'jquery.fc_set_tab_list.js' , 'jquery.fc_toggle_element.js' , 'jquery.fc_resize_elements.js', 'jquery.fc_show_popup.js' , 'general.js', 'pages_tree.js' ),
+    				'individual'	=> array (
+    					'pages'				=> 'backend_pages_modify.js',
+    					'access'			=> 'backend_users_index.js',
+    					'addons'			=> 'backend_addons.js',
+    					'media'				=> 'backend_media.js',
+    					'preferences'		=> 'backend_preferences.js',
+    					'settings'			=> 'backend_settings_index.js',
+    					'login_index'		=> 'login.js'
+    				)
+    			)
+    		)
+    	)
+    );
