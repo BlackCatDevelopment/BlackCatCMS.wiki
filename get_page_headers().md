@@ -100,14 +100,23 @@ There are only two valid values expected as the first level keys: **backend** an
 ### Second level keys
 
 * css  
-    multidimensional Array  
+    _multidimensional Array_  
     List of (additional) CSS files; there's no need to add frontend.css/backend.css here!
 * js  
-    Array  
+    _Array_  
     List of (additional) JavaScript files
 * jquery  
-    multidimensional Array
+    _multidimensional Array_  
     Allows to load the jQuery Core, the jQuery UI Core, an UI Theme, and UI effects. Please note that the correct order of the components is important. (Example: "dialog" requires "widget" and "mouse" to be loaded first.) The module author is responsible for a complete and correctly ordered list.
 * meta  
-    Array  
+    _Array_  
     List of META tags; used "as is", so set the complete HTML here!
+
+### Valid keys for 'css' subkey
+
+* media  
+    _String_  
+    HTML attribute "media"; see http://de.selfhtml.org/css/formate/einbinden.htm#link_media
+* file  
+    _String_  
+    File name without path. If you place your CSS files in a subdirectory ('css', for example), set this to the relative path: 'file' => 'css/print.css'
