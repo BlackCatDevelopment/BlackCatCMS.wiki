@@ -92,3 +92,22 @@ The definitions are made as a multidimensional array with name `$mod_headers`.
     		)
     	)
     );
+
+### First level keys
+
+There are only two valid values expected as the first level keys: **backend** and **frontend**. As you'd expect, definitions made for 'backend' are used in the backend and vice versa.
+
+### Second level keys
+
+* css  
+    multidimensional Array  
+    List of (additional) CSS files; there's no need to add frontend.css/backend.css here!
+* js  
+    Array  
+    List of (additional) JavaScript files
+* jquery  
+    multidimensional Array
+    Allows to load the jQuery Core, the jQuery UI Core, an UI Theme, and UI effects. Please note that the correct order of the components is important. (Example: "dialog" requires "widget" and "mouse" to be loaded first.) The module author is responsible for a complete and correctly ordered list.
+* meta  
+    Array  
+    List of META tags; used "as is", so set the complete HTML here!
