@@ -2,15 +2,19 @@
 
 Include this call in the `<head>`-part of the template:
 
- <html>
-   <head>
-   <?php get_page_headers(); ?>
-   ...more...
-   </head>
-   <body>
-   ...
-   </body>
- </html>
+    <html>
+        <head>
+        <?php get_page_headers(); ?>
+        ...more...
+        </head>
+        <body>
+        ...
+        </body>
+    </html>
+
+For Backend templates, use:
+
+    {get_page_headers( "backend", true, "$section_name")}
 
 There's no need to add different calls ('css','jquery',...) as with the old `register_frontend_modfiles()`.
 
