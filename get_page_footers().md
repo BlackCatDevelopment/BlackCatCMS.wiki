@@ -34,7 +34,6 @@ Of course, neither CSS files can be loaded nor META-settings can be made in the 
 
 Example:
 
-`
     $mod_footers = array(
         'frontend' => array(
             'script' => array(
@@ -44,4 +43,3 @@ Example:
            ),
        ),
     );
-`
