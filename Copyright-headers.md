@@ -1,5 +1,4 @@
-
-## Files inherited from Website Baker
+## Files inherited from Website Baker and LEPTON 1.x
 
 This is the correct file header for core files that were inherited from Website Baker 2.8.1 and LEPTON 1.x. Please note that the `@category` and `@package` tags may differ. A list of values for these tags will be published later. 
 
@@ -28,3 +27,27 @@ This is the correct file header for core files that were inherited from Website 
      *
      */
 
+## Files created for LEPTON2BCE
+
+    /**
+     *   This program is free software; you can redistribute it and/or modify
+     *   it under the terms of the GNU General Public License as published by
+     *   the Free Software Foundation; either version 3 of the License, or (at
+     *   your option) any later version.
+     *
+     *   This program is distributed in the hope that it will be useful, but
+     *   WITHOUT ANY WARRANTY; without even the implied warranty of
+     *   MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+     *   General Public License for more details.
+     *
+     *   You should have received a copy of the GNU General Public License
+     *   along with this program; if not, see <http://www.gnu.org/licenses/>.
+     *
+     *   @author          LEPTON v2.0 Black Cat Edition Development
+     *   @copyright       2013, LEPTON v2.0 Black Cat Edition Development
+     *   @link            http://www.lepton2.org
+     *   @license         http://www.gnu.org/licenses/gpl.html
+     *   @category        LEPTON2BCE_Core
+     *   @package         LEPTON2BCE_Core
+     *
+     */
