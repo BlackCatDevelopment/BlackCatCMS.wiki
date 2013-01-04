@@ -1,4 +1,5 @@
-# Files inherited from Website Baker
+
+## Files inherited from Website Baker
 
 This is the correct file header for core files that were inherited from Website Baker 2.8.1 and LEPTON 1.x. Please note that the `@category` and `@package` tags may differ. A list of values for these tags will be published later. 
 
