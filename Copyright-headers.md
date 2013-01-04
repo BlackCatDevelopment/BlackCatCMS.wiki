@@ -52,7 +52,7 @@ This is the correct file header for core files that were inherited from Website 
      *
      */
 
-## Valid @package entries
+## Valid @category terms
 
 **LEPTON2BCE_Core**
 
@@ -73,3 +73,14 @@ Files located in `./modules` subfolder if they are part of the bundle.
 **LEPTON2BCE_3rd_Party**
 
 Preferred for modules created for LEPTON v2.0, but not mandatory.
+
+## Valid @package terms
+
+**WB_Compatibility**
+
+* files located in `./include` subfolder
+* ./framework/wb2compat.php
+
+**Other**
+
+Any other files get their package from the folder they're located in, so it's _'Account'_ for `./account` subfolder and _'menu_link'_ for `menu_link` module and so on.
