@@ -3,3 +3,11 @@ Welcome to the LEPTON_2_BlackCat wiki!
 **We need you!**
 
 Want to help make this even better? Tell us about faults, missing pages, whatever. We're no native English speakers, so any help is welcome!
+
+Use the [Pages] Tab above to see a list of pages.
+
+**Quick navigation**
+
+* [API Reference](https://github.com/webbird/LEPTON_2_BlackCat/wiki/API-Reference)
+* [New helper classes](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Helper-classes)
+* [Deprecated (and removed) methods](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Deprecated-methods-in-LEPTON-v2.0)
