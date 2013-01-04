@@ -51,3 +51,25 @@ This is the correct file header for core files that were inherited from Website 
      *   @package         LEPTON2BCE_Core
      *
      */
+
+## Valid @package entries
+
+**LEPTON2BCE_Core**
+
+Files located in subfolders:
+
+    ./account
+    ./framework
+    ./backend
+    ./include
+    ./install
+    ./languages
+    ./media (only if part of the bundle)
+
+**LEPTON2BCE_Modules**
+
+Files located in `./modules` subfolder if they are part of the bundle.
+
+**LEPTON2BCE_3rd_Party**
+
+Preferred for modules created for LEPTON v2.0, but not mandatory.
