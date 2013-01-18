@@ -18,6 +18,14 @@ If a WYSIWYG editor ships a class file `c_editor.php`, that class is loaded when
 
 Contains the name of the default skin. Used by getSkin() to return a default value if no skin is set. This is NULL by default, so it should be overridden.
 
+**private** _$default_height_
+
+Default editor height if no other value is set by the user. Used by getHeight(). Default value is '250px';
+
+**private** _$default_width_
+
+Default editor width if no other value is set by the user. Used by getWidth(). Default value is '100%';
+
 ### Class methods
 
 The following class methods **must** be defined by the `c_editor` class:
