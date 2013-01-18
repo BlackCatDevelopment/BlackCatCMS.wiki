@@ -53,3 +53,23 @@ The following class methods **can** be defined by the `c_editor` class:
     getSkins($skin_path)
 
 There are default functions defined in the base class that should fit in most cases.
+
+## Additional options
+
+There may be additional options that should be presented by WYSIWYG_Admin. In most cases, it is not useful to show each and every option an editor provides, but there may be some that are important.
+
+The `c_editor` class may override the getAdditionalSettings() method of the base class in this case. It must return an array with some info about the settings. Example:
+
+    public function getAdditionalSettings()
+    {
+        return array(
+            array( 'name' => 'autoParagraph', 'type' => 'boolean', 'default' => 'false' )
+        );
+    }
+
+* name  
+    The name of the option
+* type  
+    Option type. 'boolean' creates a radio select with 'true' and 'false' as valid values.
+* default  
+    Default value
