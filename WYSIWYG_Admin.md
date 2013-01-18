@@ -12,6 +12,14 @@ If a WYSIWYG editor ships a class file `c_editor.php`, that class is loaded when
     require sanitize_path(realpath(dirname(__FILE__).'/../wysiwyg_admin/c_editor_base.php'));
     final class c_editor extends c_editor_base {...}
 
+### Class vars
+
+**private** _$default_skin_
+
+Contains the name of the default skin. Used by getSkin() to return a default value if no skin is set. This is NULL by default, so it should be overridden.
+
+### Class methods
+
 The following class methods **must** be defined by the `c_editor` class:
 
 _Scalar_ **getSkinPath()**
