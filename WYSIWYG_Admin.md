@@ -14,7 +14,7 @@ If a WYSIWYG editor ships a class file `c_editor.php`, that class is loaded when
 
 The following class methods **must** be defined by the c_editor class:
 
-**getSkinPath()**
+_Scalar_ **getSkinPath()**
 
 Must return the path where skins are located. Example:
 
@@ -24,7 +24,7 @@ Must return the path where skins are located. Example:
     }
 
   
-**getToolbars()**
+_Array_ **getToolbars()**
 
 Must return a list of available toolbar configurations.
 
