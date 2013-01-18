@@ -73,3 +73,12 @@ The `c_editor` class may override the getAdditionalSettings() method of the base
     Option type. 'boolean' creates a radio select with 'true' and 'false' as valid values.
 * default  
     Default value
+
+**Valid types**
+
+* boolean
+* number
+* text
+* selection
+
+If type is 'selection', there must be a key 'options' containing an array of allowed values.
