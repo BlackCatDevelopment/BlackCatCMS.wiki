@@ -12,7 +12,7 @@ If a WYSIWYG editor ships a class file `c_editor.php`, that class is loaded when
     require sanitize_path(realpath(dirname(__FILE__).'/../wysiwyg_admin/c_editor_base.php'));
     final class c_editor extends c_editor_base {...}
 
-The following class methods **must** be defined by the c_editor class:
+The following class methods **must** be defined by the `c_editor` class:
 
 _Scalar_ **getSkinPath()**
 
@@ -29,7 +29,7 @@ _Array_ **getToolbars()**
 Must return a list of available toolbar configurations.
 
 
-The following class methods **can** be defined by the c_editor class:
+The following class methods **can** be defined by the `c_editor` class:
 
     getHeight(&$config)
     getWidth(&$config)
