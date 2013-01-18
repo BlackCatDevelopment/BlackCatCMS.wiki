@@ -1,0 +1,39 @@
+With the new improved WYSIWYG_Admin Admin-Tool, each editor may ship it's own config class to provide any number of configurable options. By default, the following options are provided:
+
+* Editor skin
+* Toolbar
+* Width
+* Height
+
+# The c_editor class
+
+If a WYSIWYG editor ships a class file c_editor.php, that class is loaded when WYSIWYG_Admin presents the settings. The c_editor class must inherit from the c_editor_base class included with WYSWIWYG_Admin.
+
+    require sanitize_path(realpath(dirname(__FILE__).'/../wysiwyg_admin/c_editor_base.php'));
+    final class c_editor extends c_editor_base {...}
+
+The following class methods **must** be defined by the c_editor class:
+
+**getSkinPath()**
+
+Must return the path where skins are located. Example:
+
+    public function getSkinPath()
+    {
+        return sanitize_path(realpath(dirname(__FILE__).'/ckeditor/skins'));
+    }
+
+  
+**getToolbars()**
+
+Must return a list of available toolbar configurations.
+
+
+The following class methods **can** be defined by the c_editor class:
+
+    getHeight(&$config)
+    getWidth(&$config)
+    getSkin(&$config)
+    getSkins($skin_path)
+
+There are default functions defined in the base class that should fit in most cases.
