@@ -5,9 +5,9 @@ With the new improved WYSIWYG_Admin Admin-Tool, each editor may ship it's own co
 * Width
 * Height
 
-# The c_editor class
+## The c_editor class
 
-If a WYSIWYG editor ships a class file c_editor.php, that class is loaded when WYSIWYG_Admin presents the settings. The c_editor class must inherit from the c_editor_base class included with WYSWIWYG_Admin.
+If a WYSIWYG editor ships a class file `c_editor.php`, that class is loaded when WYSIWYG_Admin presents the settings. The `c_editor` class must inherit from the `c_editor_base` class included with WYSWIWYG_Admin.
 
     require sanitize_path(realpath(dirname(__FILE__).'/../wysiwyg_admin/c_editor_base.php'));
     final class c_editor extends c_editor_base {...}
