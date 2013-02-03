@@ -1,4 +1,4 @@
-The new Helper classes, introduced with LEPTON v2.0, basically address following tasks:
+The new Helper classes, introduced with Black Cat CMS, basically address following tasks:
 
 ## Specialization
 
@@ -14,22 +14,22 @@ Modules can include Helper classes directly or by using the new core method $wb-
 
 # Namespace
 
-> LEPTON_Helper_*
+> CAT_Helper_*
 
 # Folder
 
-> [LEPTON install dir]/framework/LEPTON/Helper/*
+> [CAT install dir]/framework/CAT/Helper/*
 
 # Available classes
 
-* [LEPTON_Helper_Addons](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Class-LEPTON_Helper_Addons)
-* [LEPTON_Helper_Array](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Class-LEPTON_Helper_Array)
-* [LEPTON_Helper_Directory](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Class-LEPTON_Helper_Directory)
-* LEPTON_Helper_DropLEP
-* LEPTON_Helper_I18n
-* LEPTON_Helper_Image
-* LEPTON_Helper_KLogger
-* LEPTON_Helper_ListBuilder
-* LEPTON_Helper_Upload
-* LEPTON_Helper_Zip
+* [CAT_Helper_Addons](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Class-CAT_Helper_Addons)
+* [CAT_Helper_Array](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Class-CAT_Helper_Array)
+* [CAT_Helper_Directory](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Class-CAT_Helper_Directory)
+* CAT_Helper_DropLEP
+* CAT_Helper_I18n
+* CAT_Helper_Image
+* CAT_Helper_KLogger
+* CAT_Helper_ListBuilder
+* CAT_Helper_Upload
+* CAT_Helper_Zip
 
