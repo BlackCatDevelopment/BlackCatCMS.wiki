@@ -51,3 +51,10 @@ Every module and template installation file has to include a file info.php, whic
     WYSIWYG Editors, like CKEditor, TinyMCE, ...
 * widget  
     Widgets for use in the Backend (this is work in progress...)
+
+# Template types (var $template_function)
+
+* template  
+    Frontend template
+* theme  
+    Backend theme
