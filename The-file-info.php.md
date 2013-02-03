@@ -37,7 +37,7 @@ Every module and template installation file has to include a file info.php, whic
     $language_author
     $language_guid
 
-# Module types ($module_function)
+# Module types (var $module_function)
 
 * page  
     Modules that add frontend functionality, like Shop, Gallery, News, ...
