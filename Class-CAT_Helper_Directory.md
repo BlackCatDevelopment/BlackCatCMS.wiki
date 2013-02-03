@@ -131,3 +131,4 @@ Checks if a directory is "world writable".
 ### Synopsis
 
 `$dir->is_world_writable( ''String'' $path )`
+
