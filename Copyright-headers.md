@@ -16,18 +16,18 @@ This is the correct file header for core files that were inherited from Website 
      *   You should have received a copy of the GNU General Public License
      *   along with this program; if not, see <http://www.gnu.org/licenses/>.
      *
-     *   @author          Website Baker Project, LEPTON Project, LEPTON v2.0 Black Cat Edition Development
+     *   @author          Website Baker Project, LEPTON Project, Black Cat Development
      *   @copyright       2004-2010, Website Baker Project
      *   @copyright       2011-2012, LEPTON Project
-     *   @copyright       2013, LEPTON v2.0 Black Cat Edition Development
-     *   @link            http://www.lepton2.org
+     *   @copyright       2013, Black Cat Development
+     *   @link            http://blackcat-cms.org
      *   @license         http://www.gnu.org/licenses/gpl.html
-     *   @category        LEPTON2BCE_Core
-     *   @package         LEPTON2BCE_Core
+     *   @category        CAT_Core
+     *   @package         CAT_Core
      *
      */
 
-## Files created for LEPTON2BCE
+## Files created for Black Cat CMS
 
     /**
      *   This program is free software; you can redistribute it and/or modify
@@ -43,18 +43,18 @@ This is the correct file header for core files that were inherited from Website 
      *   You should have received a copy of the GNU General Public License
      *   along with this program; if not, see <http://www.gnu.org/licenses/>.
      *
-     *   @author          LEPTON v2.0 Black Cat Edition Development
-     *   @copyright       2013, LEPTON v2.0 Black Cat Edition Development
-     *   @link            http://www.lepton2.org
+     *   @author          Black Cat Development
+     *   @copyright       2013, Black Cat Development
+     *   @link            http://blackcat-cms.org
      *   @license         http://www.gnu.org/licenses/gpl.html
-     *   @category        LEPTON2BCE_Core
-     *   @package         LEPTON2BCE_Core
+     *   @category        CAT_Core
+     *   @package         CAT_Core
      *
      */
 
 ## Valid @category terms
 
-**LEPTON2BCE_Core**
+**CAT_Core**
 
 Files located in subfolders:
 
@@ -66,13 +66,13 @@ Files located in subfolders:
     ./languages
     ./media (only if part of the bundle)
 
-**LEPTON2BCE_Modules**
+**CAT_Modules**
 
 Files located in `./modules` subfolder if they are part of the bundle.
 
-**LEPTON2BCE_3rd_Party**
+**CAT_3rd_Party**
 
-Preferred for modules created for LEPTON v2.0, but not mandatory.
+Preferred for modules created for Black Cat CMS, but not mandatory.
 
 ## Valid @package terms
 
