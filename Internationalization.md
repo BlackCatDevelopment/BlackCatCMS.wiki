@@ -1,6 +1,6 @@
 Internationalization means the automatic "translation" of language strings into different languages. This is done by having separate language files for each language, containing an array of strings.
 
-In LEPTON2BCE, Internationalization is much more intuitive than in v1.x. Instead of using more or less meaningless array keys, we use the complete English language string as the key.
+In Black Cat CMS, Internationalization is much more intuitive than in LEPTON v1.x or Website Baker. Instead of using more or less meaningless array keys, we use the complete English language string as the key.
 
 Example:
 
