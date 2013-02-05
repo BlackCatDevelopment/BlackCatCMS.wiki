@@ -40,6 +40,11 @@ Must return the path where skins are located. Example:
     }
 
   
+_Scalar_ **getPluginsPath()**
+
+Must return the path where additional plugins are located.
+
+
 _Array_ **getToolbars()**
 
 Must return a list of available toolbar configurations.
@@ -73,6 +78,8 @@ The `c_editor` class may override the getAdditionalSettings() method of the base
     Option type. 'boolean' creates a radio select with 'true' and 'false' as valid values.
 * default  
     Default value
+* requires  
+    _Optional_ Name of a plugin that is required for this option
 
 **Valid types**
 
@@ -82,3 +89,9 @@ The `c_editor` class may override the getAdditionalSettings() method of the base
 * selection
 
 If type is 'selection', there must be a key 'options' containing an array of allowed values.
+
+## Additional Plugins
+
+A user may install additional plugins, or the author of the editor module may define some of the plugins included with the bundle as optional. 
+
+The `c_editor` class may override the `getAdditionalPlugins()` method of the base class in this case. It must return an array with a list of additional plugins.
