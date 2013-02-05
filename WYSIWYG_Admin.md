@@ -16,15 +16,15 @@ If a WYSIWYG editor ships a class file `c_editor.php`, that class is loaded when
 
 **private** _$default_skin_
 
-Contains the name of the default skin. Used by getSkin() to return a default value if no skin is set. This is NULL by default, so it should be overridden.
+Contains the name of the default skin. Used by `getSkin()` to return a default value if no skin is set. This is NULL by default, so it should be overridden.
 
-**private** _$default_height_
+**private** _$default_height_ 
 
-Default editor height if no other value is set by the user. Used by getHeight(). Default value is '250px';
+Default editor height if no other value is set by the user. Used by `getHeight()`. Default value is '250px';
 
-**private** _$default_width_
+**private** _$default_width_ 
 
-Default editor width if no other value is set by the user. Used by getWidth(). Default value is '100%';
+Default editor width if no other value is set by the user. Used by `getWidth()`. Default value is '100%';
 
 ### Class methods
 
@@ -63,7 +63,7 @@ There are default functions defined in the base class that should fit in most ca
 
 There may be additional options that should be presented by WYSIWYG_Admin. In most cases, it is not useful to show each and every option an editor provides, but there may be some that are important.
 
-The `c_editor` class may override the getAdditionalSettings() method of the base class in this case. It must return an array with some info about the settings. Example:
+The `c_editor` class may override the `getAdditionalSettings()` method of the base class in this case. It must return an array with some info about the settings. Example:
 
     public function getAdditionalSettings()
     {
