@@ -24,6 +24,7 @@ Modules can include Helper classes directly or by using the new core method $wb-
 
 * [CAT_Helper_Addons](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Class-CAT_Helper_Addons)
 * [CAT_Helper_Array](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Class-CAT_Helper_Array)
+* [CAT_Helper_DateTime](https://github.com/webbird/LEPTON_2_BlackCat/wiki/CAT_Helper_DateTime)
 * [CAT_Helper_Directory](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Class-CAT_Helper_Directory)
 * CAT_Helper_DropLEP
 * CAT_Helper_I18n
