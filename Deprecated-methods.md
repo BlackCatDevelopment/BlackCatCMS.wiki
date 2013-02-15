@@ -8,3 +8,7 @@
     Never used (it was used only by admins/media/index.php, but this was completely rewritten)
 * remove_path()  
     Never used
+* media_dirs_ro()  
+    Not used anymore (rewritten media management)
+* media_dirs_rw()  
+    Not used anymore (was used by admins/media/index.php)
