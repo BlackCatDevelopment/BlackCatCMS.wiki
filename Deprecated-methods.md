@@ -6,3 +6,5 @@
     Only used by captcha, so moved there
 * get_home_folders()  
     Never used (it was used only by admins/media/index.php, but this was completely rewritten)
+* remove_path()  
+    Never used
