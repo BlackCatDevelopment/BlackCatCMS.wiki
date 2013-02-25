@@ -20,6 +20,10 @@ Modules can include Helper classes directly or by using the new core method $wb-
 
 > [CAT install dir]/framework/CAT/Helper/*
 
+# Usage
+
+    CAT_Helper_NAME::getInstance()->METHOD()
+
 # Available classes
 
 * [CAT_Helper_Addons](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Class-CAT_Helper_Addons)
