@@ -24,6 +24,12 @@ Modules can include Helper classes directly or by using the new core method $wb-
 
     CAT_Helper_NAME::getInstance()->METHOD()
 
+You can always use `getInstance()` to get an object instance and store it in a var:
+
+    $helper = CAT_Helper_NAME::getInstance();
+    ... later ...
+    $helper->METHOD();
+
 # Available classes
 
 * [CAT_Helper_Addons](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Class-CAT_Helper_Addons)
@@ -36,6 +42,7 @@ Modules can include Helper classes directly or by using the new core method $wb-
 * CAT_Helper_KLogger
 * CAT_Helper_ListBuilder
 * [CAT_Helper_Mail](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Class-CAT_Helper_Mail)
+* CAT_Helper_Template
 * CAT_Helper_Upload
 * CAT_Helper_Zip
 
