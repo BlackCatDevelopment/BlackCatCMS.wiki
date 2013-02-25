@@ -1,8 +1,8 @@
 # Class CAT_Helper_Addons
 
-Methods for installing and checking addons.
+Methods for finding, listing, installing and checking addons.
 
-## get_addons( $selected = 1 , $type = '', $function = '' , $permissions = '' , $order = 'name' )
+## get_addons()
 
 Allows to get a list of installed addons.
 
@@ -29,6 +29,23 @@ Allows to get a list of installed addons.
 
     CAT_Helper_Addons::getInstance()->get_addons( -1 , 'module', 'page' );
 
+## preCheckAddon()
+
+Check addons requirements (precheck.php) before installation.
+
+### Params
+
+* $temp_addon_file  
+  temp file (from file upload)
+* $temp_path
+  temp path (from file upload)
+* $delete_on_fail  
+  delete $temp_addon_file if the check fails; default: true
+* $always_return_result  
+  always return rendered result, also if all checks pass (used by installer); default: false
+
+# To be documented later...
+
 	register_page_title($page_id, $module_name, $module_directory)
 	unregister_page_title($page_id, $module_directory)
 	is_registered_page_title($page_id, $module_directory)
@@ -41,7 +58,6 @@ Allows to get a list of installed addons.
 	get_page_title($page_id)
 	get_page_description($page_id)
 	get_page_keywords($page_id)
-	preCheckAddon($temp_addon_file, $temp_path = NULL, $delete_on_fail = true, $always_return_result = false)
 	getVersion($version, $strip_suffix = true)
 	getVersion2($version)
 	versionCompare($version1, $version2, $operator = '>=')
