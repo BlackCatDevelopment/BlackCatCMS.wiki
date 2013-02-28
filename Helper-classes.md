@@ -42,7 +42,9 @@ You can always use `getInstance()` to get an object instance and store it in a v
 * CAT_Helper_KLogger
 * CAT_Helper_ListBuilder
 * [CAT_Helper_Mail](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Class-CAT_Helper_Mail)
+* CAT_Helper_Protect
 * CAT_Helper_Template
 * CAT_Helper_Upload
+* CAT_Helper_Validate
 * CAT_Helper_Zip
 
