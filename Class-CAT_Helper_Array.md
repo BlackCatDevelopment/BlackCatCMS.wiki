@@ -29,11 +29,6 @@ Removes duplicate items from multi-dimensional array.
 
 `ArrayUniqueRecursive( Array $array );`
  
-## How to use in modules
+## Usage example
 
-    $sorter = new LEPTON_Helper_Array();
-    $langs  = $sorter->ArraySort( $browser_langs, 'qual', 'desc', true );
-
-Or:
-
-    $langs = $wb->get_helper('Array')->ArraySort( $browser_langs, 'qual', 'desc', true );
+    $langs  = CAT_Helper_Array::getInstance()->ArraySort( $browser_langs, 'qual', 'desc', true );
