@@ -4,7 +4,7 @@ Welcome to the LEPTON_2_BlackCat wiki!
 
 Want to help make this even better? Tell us about faults, missing pages, whatever. We're no native English speakers, so any help is welcome!
 
-Use the [Pages] Tab above to see a list of pages.
+Use the [Pages](https://github.com/webbird/LEPTON_2_BlackCat/wiki/_pages) Tab above to see a complete list of pages.
 
 **Quick navigation**
 
