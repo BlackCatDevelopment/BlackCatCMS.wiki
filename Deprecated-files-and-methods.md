@@ -1,3 +1,14 @@
+We have moved a lot of methods to their own classes, but left the old ones for backward compatibility. Anyway, there are some methods that were removed completely.
+
+Also, we have removed some files that cannot be used anymore.
+
+# Removed files
+
+./backend/interface/charsets.php
+---> use `CAT_Helper_I18n::getInstance()->getCharsets();` to get a list of known charsets
+
+# Removed methods
+
 * register_frontend_modfiles()  
     Use [get_page_headers()](https://github.com/webbird/LEPTON_2_BlackCat/wiki/get_page_headers) without any params to replace all calls with only one
 * register_frontend_modfiles_body()  
