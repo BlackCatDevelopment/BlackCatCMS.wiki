@@ -4,8 +4,8 @@ Also, we have removed some files that cannot be used anymore.
 
 # Removed files
 
-./backend/interface/charsets.php
----> use `CAT_Helper_I18n::getInstance()->getCharsets();` to get a list of known charsets
+* ./backend/interface/charsets.php  
+    ---> use `CAT_Helper_I18n::getInstance()->getCharsets();` to get a list of known charsets
 
 # Removed methods
 
