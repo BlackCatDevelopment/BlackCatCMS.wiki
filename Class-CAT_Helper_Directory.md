@@ -1,5 +1,20 @@
 This class contains convenience methods for directory and file handling.
 
+# Methods
+
+## Create / Remove
+
+### _Boolean_ createDirectory( _String_ $dir_name, _Optional String_ $dir_mode = OCTAL_DIR_MODE, _Optional Boolean_ $createIndex = false )
+
+Creates directory `$dir_name`. Returns `true` on success, `false` otherwise. If optional param `$createIndex` is set to `true`, an `index.php` file will be created.
+
+### _Boolean_ removeDirectory( _String_ $directory)
+
+Removes `$directory` **with all files and subdirectories!** Returns `true` on success, `false` otherwise.
+
+## Scan / Find
+
+
 ## $dir->getFiles(<Directory>)
 
 Short for `$dir->scanDirectory( $dir, true, true, $remove_prefix )`
