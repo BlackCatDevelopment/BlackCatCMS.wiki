@@ -1,6 +1,27 @@
-The Date and Time Helper class replaces `timezones.php` located in `framework` subfolder, and `date_formats.php`, `time_formats.php` and `timezones.php` in `backend/interface` subfolder. For backward compatibility, these files are still there, but use the helper.
+The Date and Time Helper class replaces `timezones.php` located in `framework` subfolder, and `date_formats.php`, `time_formats.php` and `timezones.php` in `backend/interface` subfolder. 
+
+All methods are static, but can also be used in OO context.
 
 # Methods
+
+## _Boolean_ checkDateformat( _String_ $date_format )
+
+Checks given `$date_format` against list defined in `getDateFormats()`. Returns `true` if it is a valid format, `false` otherwise.
+
+## checkTimeformat($time_format)
+
+Checks `$time_format` against list defined in `getTimeFormats()`. Returns `true` if it is a valid format, `false` otherwise.
+
+	checkTZ($tz)
+	getDate($t=NULL,$long=false)
+	getTime($t=NULL)
+	getDateTime($t=NULL)
+	getTimezones()
+	getTimeFormats()
+	getDateFormats()
+	getDefaultTimeFormat()
+	getDefaultDateFormatShort()
+	getDefaultDateFormatLong()
 
 ## getTimezones()
 
