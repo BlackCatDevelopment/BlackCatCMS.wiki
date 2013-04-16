@@ -4,6 +4,8 @@ Also, we have removed some files that cannot be used anymore.
 
 # Removed files
 
+* ./framework/sys.constants.php  
+    AUTH_* moved to class CAT_Users; URL_HELP moved to initialize.php; removed others as they are not used
 * ./backend/interface/charsets.php  
     ---> use `CAT_Helper_I18n::getInstance()->getCharsets();` to get a list of known charsets
 
