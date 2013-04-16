@@ -4,24 +4,24 @@ Also, we have removed some files that cannot be used anymore.
 
 # Removed files
 
-* ./framework/sys.constants.php  
+* **./framework/sys.constants.php**  
     AUTH_* moved to class CAT_Users; URL_HELP moved to initialize.php; removed others as they are not used
-* ./backend/interface/charsets.php  
+* **./backend/interface/charsets.php**  
     ---> use `CAT_Helper_I18n::getInstance()->getCharsets();` to get a list of known charsets
 
 # Removed methods
 
-* register_frontend_modfiles()  
+* **register_frontend_modfiles()**  
     Use [get_page_headers()](https://github.com/webbird/LEPTON_2_BlackCat/wiki/get_page_headers) without any params to replace all calls with only one
-* register_frontend_modfiles_body()  
+* **register_frontend_modfiles_body()**  
     Use [get_page_footers()](https://github.com/webbird/LEPTON_2_BlackCat/wiki/get_page_footers) without any params to replace all calls with only one
-* file_list()  
+* **file_list()**  
     Only used by captcha, so moved there
-* get_home_folders()  
+* **get_home_folders()**  
     Never used (it was used only by admins/media/index.php, but this was completely rewritten)
-* remove_path()  
+* **remove_path()**  
     Never used
-* media_dirs_ro()  
+* **media_dirs_ro()**  
     Not used anymore (rewritten media management)
-* media_dirs_rw()  
+* **media_dirs_rw()**  
     Not used anymore (was used by admins/media/index.php)
