@@ -34,7 +34,7 @@ You can always use `getInstance()` to get an object instance and store it in a v
 * [CAT_Helper_DateTime](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Class-CAT_Helper_DateTime)
 * [CAT_Helper_Directory](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Class-CAT_Helper_Directory)
 * CAT_Helper_DropLEP
-* CAT_Helper_I18n
+* [CAT_Helper_I18n](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Class-CAT_Helper_I18n)
 * CAT_Helper_Image
 * CAT_Helper_KLogger
 * CAT_Helper_ListBuilder
