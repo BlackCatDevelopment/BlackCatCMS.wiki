@@ -12,10 +12,10 @@ When the user login name is validated, the '@' symbol is forbidden by default. I
 
 If this option is enabled, the user account will be deactivated if a user has attempted to login too many times. Please not that the only way to re-activate this account is by an admin!
 
-**Security settings -> "Use csrf-magic to protect forms (frontend only)"
+**Security settings -> "Use csrf-magic to protect forms (frontend only)"**
 
 We use a nice little library to add some CSRF protection to forms in the backend. If you wish to use this for your frontend forms too, enable this setting. Please note that this features requires cookies.
 
-**Security settings -> "Defer executing csrf_check() until manual call"
+**Security settings -> "Defer executing csrf_check() until manual call"**
 
 This is an option of the csrf-magic library that may help if you have problems using it in the frontend. In fact, using csrf-magic in the frontend is not tested yet.
