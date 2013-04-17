@@ -8,6 +8,8 @@ Also, we have removed some files that cannot be used anymore.
     AUTH_* moved to class CAT_Users; URL_HELP moved to initialize.php; removed others as they are not used
 * **./backend/interface/charsets.php**  
     ---> use `CAT_Helper_I18n::getInstance()->getCharsets();` to get a list of known charsets
+* **./backend/interface/er_levels.php**  
+    ---> Error levels are defined in initialize.php; use `CAT_Registry::get('ER_LEVELS','array')` to retrieve the list 
 
 # Removed methods
 
