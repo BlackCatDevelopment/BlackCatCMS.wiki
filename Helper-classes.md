@@ -6,6 +6,8 @@ The new Helper classes, introduced with Black Cat CMS, basically address followi
   Some classes, like the ZIP Helper, are wrappers around other classes, like PclZip. This allows to use specialized external classes that may be replaced later without changing the API.
 * **Easier use for modules**  
   Modules can include Helper classes directly using `CAT_Helper_NAME::getInstance()`. (No `include` needed, this is handled by the CAT Autoloader.) In combination with the API abstraction mentioned above, this makes it easy to use.
+* **Global accessors**  
+    See https://github.com/webbird/LEPTON_2_BlackCat/wiki/Global-accessors
 
 # Namespace
 
