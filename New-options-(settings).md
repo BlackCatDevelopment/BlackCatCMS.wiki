@@ -14,7 +14,7 @@ If this option is enabled, the user account will be deactivated if a user has at
 
 **Security settings -> "Use csrf-magic to protect forms (frontend only)"**
 
-We use a nice little library to add some CSRF protection to forms in the backend. If you wish to use this for your frontend forms too, enable this setting. Please note that this features requires cookies.
+We use a nice little library to add some CSRF protection to forms in the backend. If you wish to use this for your frontend forms too, enable this setting. Please note that this feature requires cookies.
 
 **Security settings -> "Defer executing csrf_check() until manual call"**
 
