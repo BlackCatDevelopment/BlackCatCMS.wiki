@@ -22,14 +22,46 @@ Example:
 
 This one is taken from the WYSIWYG-Admin tool. It is used to load the language file of the currently used WYSIWYG editor. As that file is outside the default paths (not located in <CORE>/languages and not in the current module path), the path is given as second param.
 
-	checkFile( $file, $check_var, $check_only = false )
-	checkLang($lang)
-	setPath( $path, $var = NULL )
-	getLang()
-	translate( $msg, $attr = array() )
-	dump( $prefix = NULL )
-	parseFile( $file )
-	getMatchCount()
-	isLoaded( $file )
-	getCharsets()
-	getBrowserLangs( $strict_mode = true )
+### _Boolean_ checkFile( _String_ $file, _String_ $check_var, _String_ $check_only = false )
+
+Used internally to check if a given language file is valid. 
+
+### _Boolean_ checkLang( _String_ $lang )
+
+Checks given language token. This must be a two-letter-string like 'DE' or 'EN'. Returns true if the token is valid, false otherwise.
+
+### _Void_ setPath( _String_ $path, _String_ $var = NULL )
+
+Used to set a global language path. (<CORE>/languages by default)
+
+### _String_ getLang()
+
+Returns the language token of the loaded language.
+
+### _String_ translate( _String_ $msg, _Array_ $attr = array() )
+
+This is the main method. `$msg` is the string to be translated, the optional `$attr` array can contain a list of placeholders to be replaced by current values.
+
+### _Array_ dump( _String_ $prefix = NULL )
+
+Allows to dump all loaded language strings. If you set `$prefix`, only strings beginning with that prefix are returned.
+
+### _Array_ parseFile( _String_ $file )
+
+Parse given file for `translate()` calls; returns an array of strings. Can be used to extract all language strings from a file.
+
+### _String_ getMatchCount()
+
+Returns the current value of private var _last_matches. This is set by `parseFile()`.
+
+### _Boolean_ isLoaded( _String_ $file )
+
+Checks if the given file is already loaded.
+
+### _Array_ getCharsets()
+
+Moved from ./backend/interface/charsets.php. Returns a list of supported charsets. This list is hardcoded at the moment.
+
+### getBrowserLangs( _Boolean_ $strict_mode = true )
+
+Tries to figure out the browser language.
