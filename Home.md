@@ -10,5 +10,5 @@ Use the [Pages](https://github.com/webbird/LEPTON_2_BlackCat/wiki/_pages) Tab ab
 
 * [API Reference](https://github.com/webbird/LEPTON_2_BlackCat/wiki/API-Reference)
 * [New helper classes](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Helper-classes)
-* [Deprecated (and removed) methods](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Deprecated-methods)
+* [Deprecated (and removed) methods and files](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Deprecated-files-and-methods)
 * [Copyright headers](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Copyright-headers)
