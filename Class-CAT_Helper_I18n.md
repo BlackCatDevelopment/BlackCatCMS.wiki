@@ -1,5 +1,7 @@
 This is for internationalization, which means 'translating language strings from one language into another'.
 
+This is an API reference. To get some more usage instructions, see https://github.com/webbird/LEPTON_2_BlackCat/wiki/Internationalization.
+
 ### _Object_ getInstance( _String_ $lang = NULL )
 
 Despite most getInstance() methods of other helper classes, this one takes an optional param. If omitted, the LANGUAGE constant is used. If you need a handler for another language, just create a new instance giving the language token. For example, if LANGUAGE is 'DE' and you wish a handle for 'NO', use
