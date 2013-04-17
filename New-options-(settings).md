@@ -8,6 +8,10 @@ Lets you set the whole page offline while doing something in the background. You
 
 When the user login name is validated, the '@' symbol is forbidden by default. If you set this option to "enabled", using a mail address as login name will be allowed. In this case, no min. and max. username lengths will be checked to avoid problems with quite long mail addresses.
 
+**Mailer settings -> "Mailer library"
+
+Only available if more than one library is installed. At the moment, we support PHPMailer and Swift library.
+
 **Security settings -> "Disable user accounts when max login attempts is reached"**
 
 If this option is enabled, the user account will be deactivated if a user has attempted to login too many times. Please not that the only way to re-activate this account is by an admin!
