@@ -4,6 +4,8 @@ Also, we have removed some files that cannot be used anymore.
 
 # Removed files
 
+* **./framework/addon.precheck.inc.php**  
+    ---> use `CAT_Helper_Addons` instead
 * **./framework/sys.constants.php**  
     AUTH_* moved to class CAT_Users; URL_HELP moved to initialize.php; removed others as they are not used
 * **./backend/interface/charsets.php**  
