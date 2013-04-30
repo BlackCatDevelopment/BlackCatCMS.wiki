@@ -29,3 +29,5 @@ Also, we have removed some files that cannot be used anymore.
     Not used anymore (rewritten media management)
 * **media_dirs_rw()**  
     Not used anymore (was used by admins/media/index.php)
+* **get_subs()**  
+    Moved to CAT_Helper_Page, but private there; used only internally
