@@ -34,6 +34,6 @@ Code:
 
 ## Use Validate helper to sanitize form input
 
-To improve security, modules MAY use the Validate helper class to sanitize/validate user input. If you decide to not use this class, you need to create your own form data validation. Using unvalidated form data is NEVER allowed!
+To improve security, modules MAY use the Validate helper class to sanitize/validate user input. If you decide to not use this class, you need to create your own form data validation. **Using unvalidated form data is NEVER allowed!**
 
 See the [CAT_Helper_Validate](https://github.com/webbird/LEPTON_2_BlackCat/wiki/CAT_Helper_Validate) API reference for a list of available methods.
