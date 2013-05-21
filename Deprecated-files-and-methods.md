@@ -7,9 +7,9 @@ Also, we have removed some files that cannot be used anymore.
 These are keys in the `settings` table we do not use anymore.
 
 * **rename_files_on_upload**  
-    In WB, this field contains a list of suffixes that are NOT ALLOWED to upload (Blacklist) 
+    In WB, this field contains a list of suffixes that are NOT ALLOWED to upload (Blacklist)  
     In LEPTON, it's a list of suffixes that are ALLOWED (Whitelist)  
-    In both cases, the settings key name is misleading. 
+    In both cases, the settings key name is misleading.  
     ---> we use `upload_allowed` instead, which can be a list of suffixes or mime types and contains a **whitelist**
 
 # Removed files
