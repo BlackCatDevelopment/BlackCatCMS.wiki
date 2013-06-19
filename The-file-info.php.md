@@ -26,6 +26,7 @@ Every module and template installation file has to include a file info.php, whic
     $template_function = '<template|theme>';
     $template_license_terms = '<Additional usage terms>';
     $template_guid = '<GUID>';
+    $template_variants = array();
 
 ## Language files
 
@@ -58,3 +59,7 @@ Every module and template installation file has to include a file info.php, whic
     Frontend template
 * theme  
     Backend theme
+
+# Template variants (var $template_variants)
+
+If a template has different variants (i.e. color combinations or similar), the list of variants can be listed in the $template_variants array. The variants are listed in the Backend under [Settings] -> [Backend].
