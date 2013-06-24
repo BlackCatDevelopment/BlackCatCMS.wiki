@@ -51,6 +51,10 @@ Short for `$dir->scanDirectory( $dir, true, true, $remove_prefix, array('lte','h
 
 See scanDirectory()
 
+## $dir->getFilesOlderThan( $time, $dir, $remove_dir = false )
+
+Find files in `$dir` that are older than `$time`, where `$time` is a UNIX timestamp.
+
 ## $dir->sanitizePath($path)
 
 Cleans up $path by resolving/removing //, /../ etc.
