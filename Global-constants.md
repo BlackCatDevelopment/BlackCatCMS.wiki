@@ -1,5 +1,7 @@
 BlackCat CMS comes with a Registry class to set and retrieve global "constants". It's preferred to use it's methods instead of setting constants using `define()`.
 
+See [CAT_Registry](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Class-CAT_Registry) for more details.
+
 # Set globals
 
     CAT_Registry::set('<constant>', '<value>')
