@@ -2,6 +2,8 @@ BlackCat can handle templates with variants. This means, you may create ONE temp
 
 Note: Don't provide TOO much variants, this might irritate the user.
 
+## Folder structure
+
 Every template should have the following directory structure, even if it does not provide variants by default:
 
     .\templates
@@ -27,6 +29,7 @@ For every variant, create a subfolder with the name of the variant, like this (e
                                         \gallery
                                                 \index.tpl
 
+## Loader file (index.php)
 
 Now it's quite easy to create an `index.php` located in `<templatename>` folder which supports variants:
 
@@ -84,3 +87,9 @@ Now it's quite easy to create an `index.php` located in `<templatename>` folder 
 
     // Print output
     $parser->output('index.tpl', $dwoodata );
+
+## How to let the user choose from the variants
+
+BlackCat CMS automatically creates a variants select box if it finds a list of variants configured in the `info.php` of the template. So add your variants like this:
+
+    $template_variants		= array( 'default', 'gallery' );
