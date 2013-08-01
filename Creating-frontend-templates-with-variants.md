@@ -92,4 +92,10 @@ Now it's quite easy to create an `index.php` located in `<templatename>` folder 
 
 BlackCat CMS automatically creates a variants select box if it finds a list of variants configured in the `info.php` of the template. So add your variants like this:
 
-    $template_variants		= array( 'default', 'gallery' );
+    $template_variants = array( 'default', 'gallery' );
+
+## How to load the variant's CSS
+
+BlackCat CMS has an easy naming convention for autoloading. So the easiest way to autoload the variant's CSS - located in `./templates/<templatename>/css/<variantname>` - is to name it `template.css`.
+
+If you need more complex logic or different file names, use the `headers.inc.php`.
