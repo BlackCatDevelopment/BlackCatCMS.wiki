@@ -6,28 +6,28 @@ Note: Don't provide TOO much variants, this might irritate the user.
 
 Every template should have the following directory structure, even if it does not provide variants by default:
 
-    .\templates
-               \<templatename>
-                              \index.php
-                              \css
-                                        \default     default variant
-                              \templates
-                                        \default     default variant
-                                                \index.tpl
+    ./templates
+               /<templatename>
+                              /index.php
+                              /css
+                                        /default     default variant
+                              /templates
+                                        /default     default variant
+                                                /index.tpl
 
 For every variant, create a subfolder with the name of the variant, like this (example):
 
-    .\templates
-               \<templatename>
-                              \index.php
-                              \css
-                                        \default     default variant
-                                        \gallery
-                              \templates
-                                        \default     default variant
-                                                \index.tpl
-                                        \gallery
-                                                \index.tpl
+    ./templates
+               /<templatename>
+                              /index.php
+                              /css
+                                        /default     default variant
+                                        /gallery
+                              /templates
+                                        /default     default variant
+                                                /index.tpl
+                                        /gallery
+                                                /index.tpl
 
 ## Loader file (index.php)
 
@@ -99,3 +99,5 @@ BlackCat CMS automatically creates a variants select box if it finds a list of v
 BlackCat CMS has an easy naming convention for autoloading. So the easiest way to autoload the variant's CSS - located in `./templates/<templatename>/css/<variantname>` - is to name it `template.css`.
 
 If you need more complex logic or different file names, use the `headers.inc.php`.
+
+Note: If you don't need a different CSS for the variant, you don't have to create a subfolder under `css`.
