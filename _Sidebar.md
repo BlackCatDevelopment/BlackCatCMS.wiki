@@ -27,6 +27,7 @@
 * [The file info.php](https://github.com/webbird/LEPTON_2_BlackCat/wiki/The-file-info.php)
 * [Global accessors](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Global-accessors)
 * [Global constants](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Global-constants)
+* [Internationalization](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Internationalization)
 * [Deprecated files and methods](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Deprecated-files-and-methods)
 * [Dwoo based frontend templates](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Dwoo-based-frontend-templates)
 * [Creating frontend templates with variants](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Creating-frontend-templates-with-variants)
