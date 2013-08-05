@@ -1,10 +1,14 @@
 
 ### API Reference
 
+**Base classes**
+
 * [Class CAT_Backend](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Class-CAT_Backend)
 * [Class CAT_Object](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Class-CAT_Object)
 * [Class CAT_Page](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Class-CAT_Page)
 * [Class CAT_Registry](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Class-CAT_Registry)
+
+**Helper classes**
 
 * [Class CAT_Helper_Addons](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Class-CAT_Helper_Addons)
 * [Class CAT_Helper_Array](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Class-CAT_Helper_Array)
@@ -15,3 +19,9 @@
 * [Class CAT_Helper_Mail](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Class-CAT_Helper_Mail)
 * [Class CAT_Helper_Page](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Class-CAT_Helper_Page)
 * [Class CAT_Helper_Validate](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Class-CAT_Helper_Validate)
+
+### Creating modules
+
+* [Module guidelines](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Module-guidelines)
+* [Copyright headers](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Copyright-headers)
+* [The file info.php](https://github.com/webbird/LEPTON_2_BlackCat/wiki/The-file-info.php)
