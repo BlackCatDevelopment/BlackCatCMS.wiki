@@ -1,14 +1,17 @@
-For backward compatibility, we still support the show_menu2 module to create menus. We provide a Dwoo Plugin for use:
+For backward compatibility, we still support the show_menu2 module to create menus. We provide a Dwoo Plugin for using SM2:
 
     {show_menu( ...SM2 options... )}
 
 The syntax is exactly the same as usual, just use `{show_menu(...)}` instead of `<?php show_menu2(...) ?>`.
 
-In addition, we've created a **Menu Helper class** that makes use of the Page- and the ListBuilder-Helper and supports a list of menu types for easy use. For each type, a Dwoo Plugin is available.
+In addition, we've created a **Menu Helper class** that makes use of the Page- and the ListBuilder-Helpers and supports a list of menu types for easy use. For each type, a Dwoo Plugin is available.
 
 ### cat_submenu( _Integer_ <PAGE_ID>[, _Integer_ <DEPTH> )
 
-Creates a submenu for children of page `<PAGE_ID>`. The optional `<DEPTH>` allows to restrict the recurstion depth.
+Template markup: `{cat_submenu(n)}` (where `n` is the page number of the parent page)
+
+Creates a submenu of children of page `<PAGE_ID>`. The parent page itself is not in the menu. 
+The optional `<DEPTH>` allows to restrict the recursion depth.
 
 `<DEPTH>` may be a **number**, which means an **absolute depth**. This means, if the level of the given page is '3', and the given depth is '4', exactly one level is shown.
 
