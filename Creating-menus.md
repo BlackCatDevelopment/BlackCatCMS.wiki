@@ -16,3 +16,9 @@ The optional `<DEPTH>` allows to restrict the recursion depth.
 `<DEPTH>` may be a **number**, which means an **absolute depth**. This means, if the level of the given page is '3', and the given depth is '4', exactly one level is shown.
 
 `<DEPTH>` can also be **relative**, for example, '+3'. This means, the depth is always "level of given page PLUS n". (Where n is 3 in this example.)
+
+### cat_siblingsmenu( _Integer_ `<PAGE_ID>` )
+
+Template markup: `{cat_siblingsmenu(n)}` (where `n` is the page number of the page)
+
+Creates a menu of siblings of the given `<PAGE_ID>`, including the page itself.
