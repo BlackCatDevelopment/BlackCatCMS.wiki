@@ -6,7 +6,7 @@ The syntax is exactly the same as usual, just use `{show_menu(...)}` instead of 
 
 In addition, we've created a **Menu Helper class** that makes use of the Page- and the ListBuilder-Helpers and supports a list of menu types for easy use. For each type, a Dwoo Plugin is available.
 
-### cat_submenu( _Integer_ `<PAGE_ID>`[, _Integer_ `<DEPTH>` )
+### cat_submenu( _Integer_ `<PAGE_ID>`[, _Integer_ `<DEPTH>` ] )
 
 Template markup: `{cat_submenu(n)}` (where `n` is the page number of the parent page)
 
