@@ -31,3 +31,4 @@
 * [Dwoo based frontend templates](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Dwoo-based-frontend-templates)
 * [Creating frontend templates with variants](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Creating-frontend-templates-with-variants)
 * [Howto: Catch expired session on AJAX calls](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Howto:-Catch-expired-session-on-AJAX-calls)
+* [Howto: Fix WB modules](https://github.com/webbird/LEPTON_2_BlackCat/wiki/Fix-WB-modules-for-use-with-BlackCat-CMS)
