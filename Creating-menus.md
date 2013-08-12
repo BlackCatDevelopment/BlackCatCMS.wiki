@@ -22,3 +22,11 @@ The optional `<DEPTH>` allows to restrict the recursion depth.
 Template markup: `{cat_siblingsmenu(n)}` (where `n` is the page number of the page)
 
 Creates a menu of siblings of the given `<PAGE_ID>`, including the page itself.
+
+### OPTIONS
+
+If you need to change any options, for example, the CSS class for the current item, just add them as a list of comma separated options like this:
+
+`{cat_siblingsmenu(1, current: current_page_item)}`
+
+A list of available options will be added later.
