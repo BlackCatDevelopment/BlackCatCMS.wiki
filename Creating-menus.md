@@ -28,7 +28,7 @@ Show current page in menu or not. Defaults vary by menu type.
 
 These are passed to the ListBuilder. Allows to set CSS classes etc.
 
-## cat_submenu
+### cat_submenu
 
 Template markup: `{cat_submenu(n)}` (where `n` is the page number of the parent page)
 
