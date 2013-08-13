@@ -6,9 +6,9 @@ The syntax is exactly the same as usual, just use `{show_menu(...)}` instead of 
 
 In addition, we've created a **Menu Helper class** that makes use of the Page- and the ListBuilder-Helpers and supports a list of menu types for ease of use. For each type, a Dwoo Plugin is available.
 
-* cat_breadcrumb( _Integer_ `<PAGE_ID>`[, _Integer_ `<DEPTH>`[, _Boolean_ `<SHOW CURRENT>`[, _Array_ `<OPTIONS>` ] ] ] )
-* cat_submenu( _Integer_ `<PAGE_ID>`[, _Integer_ `<DEPTH>`[, _Boolean_ `<SHOW CURRENT>`[, _Array_ `<OPTIONS>` ] ] ] )
-* cat_siblingsmenu( _Integer_ `<PAGE_ID>`[, _Integer_ `<DEPTH>`[, _Boolean_ `<SHOW CURRENT>`[, _Array_ `<OPTIONS>` ] ] ] )
+* `cat_breadcrumb( _Integer_ <PAGE_ID>[, _Integer_ <DEPTH>[, _Boolean_ <SHOW CURRENT>[, _Array_ <OPTIONS> ] ] ] )`
+* `cat_submenu( _Integer_ <PAGE_ID>[, _Integer_ <DEPTH>[, _Boolean_ <SHOW CURRENT>[, _Array_ <OPTIONS> ] ] ] )`
+* `cat_siblingsmenu( _Integer_ <PAGE_ID>[, _Integer_ <DEPTH>[, _Boolean_ <SHOW CURRENT>[, _Array_ <OPTIONS> ] ] ] )`
 
 As you can see, the options are always the same. Options are:
 
