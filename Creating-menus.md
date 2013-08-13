@@ -6,22 +6,26 @@ The syntax is exactly the same as usual, just use `{show_menu(...)}` instead of 
 
 In addition, we've created a **Menu Helper class** that makes use of the Page- and the ListBuilder-Helpers and supports a list of menu types for ease of use. For each type, a Dwoo Plugin is available.
 
-* `cat_breadcrumb( _Integer_ <PAGE_ID>[, _Integer_ <DEPTH>[, _Boolean_ <SHOW CURRENT>[, _Array_ <OPTIONS> ] ] ] )`
-* `cat_submenu( _Integer_ <PAGE_ID>[, _Integer_ <DEPTH>[, _Boolean_ <SHOW CURRENT>[, _Array_ <OPTIONS> ] ] ] )`
-* `cat_siblingsmenu( _Integer_ <PAGE_ID>[, _Integer_ <DEPTH>[, _Boolean_ <SHOW CURRENT>[, _Array_ <OPTIONS> ] ] ] )`
+* `cat_breadcrumb( _Int_ <PAGE_ID>[, _Int_ <DEPTH>[, _Bool_ <CURRENT>[, _Array_ <OPTIONS> ] ] ] )`
+* `cat_submenu( _Int_ <PAGE_ID>[, _Int_ <DEPTH>[, _Bool_ <CURRENT>[, _Array_ <OPTIONS> ] ] ] )`
+* `cat_siblingsmenu( _Int_ <PAGE_ID>[, _Int_ <DEPTH>[, _Bool_ <CURRENT>[, _Array_ <OPTIONS> ] ] ] )`
 
 As you can see, the options are always the same. Options are:
 
 **PAGE_ID**
+
 This is the ID of the page the menu starts with. By default, the ID of the current page will be used.
 
 **DEPTH**
+
 Allows to restrict the recursion depth. Results vary by menu type. (See details below.)
 
-**SHOW CURRENT**
+**CURRENT**
+
 Show current page in menu or not. Defaults vary by menu type. 
 
 **OPTIONS**
+
 These are passed to the ListBuilder. Allows to set CSS classes etc.
 
 ## cat_submenu
@@ -56,6 +60,16 @@ Template markup: `{cat_breadcrumb(n)}` (where `n` is the page number of the page
 
 If you need to change any options, for example, the CSS class for the current item, just add them as a list of comma separated options like this:
 
-`{cat_siblingsmenu(1, current: current_page_item)}`
+`{cat_siblingsmenu(1, NULL, false, current: current_page_item)}`
 
-A list of available options will be added later.
+Currently supported options are:
+
+* first   
+    CSS class for the first item 
+* last   
+    CSS class for the last item
+* child   
+    CSS class for items having children
+* current   
+    CSS class for current item
+            'closed'  => 'is_closed_li_class',
