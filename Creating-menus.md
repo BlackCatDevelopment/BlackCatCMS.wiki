@@ -1,27 +1,56 @@
-For backward compatibility, we still support the show_menu2 module to create menus. We provide a Dwoo Plugin for using SM2:
+For backward compatibility, we still support the `show_menu2` module to create menus. We provide a Dwoo Plugin for using SM2:
 
     {show_menu( ...SM2 options... )}
 
 The syntax is exactly the same as usual, just use `{show_menu(...)}` instead of `<?php show_menu2(...) ?>`.
 
-In addition, we've created a **Menu Helper class** that makes use of the Page- and the ListBuilder-Helpers and supports a list of menu types for easy use. For each type, a Dwoo Plugin is available.
+In addition, we've created a **Menu Helper class** that makes use of the Page- and the ListBuilder-Helpers and supports a list of menu types for ease of use. For each type, a Dwoo Plugin is available.
 
-### cat_submenu( _Integer_ `<PAGE_ID>`[, _Integer_ `<DEPTH>` ] )
+* cat_breadcrumb( _Integer_ `<PAGE_ID>`[, _Integer_ `<DEPTH>`[, _Boolean_ `<SHOW CURRENT>`[, _Array_ `<OPTIONS>` ] ] ] )
+* cat_submenu( _Integer_ `<PAGE_ID>`[, _Integer_ `<DEPTH>`[, _Boolean_ `<SHOW CURRENT>`[, _Array_ `<OPTIONS>` ] ] ] )
+* cat_siblingsmenu( _Integer_ `<PAGE_ID>`[, _Integer_ `<DEPTH>`[, _Boolean_ `<SHOW CURRENT>`[, _Array_ `<OPTIONS>` ] ] ] )
+
+As you can see, the options are always the same. Options are:
+
+**PAGE_ID**
+This is the ID of the page the menu starts with. By default, the ID of the current page will be used.
+
+**DEPTH**
+Allows to restrict the recursion depth. Results vary by menu type. (See details below.)
+
+**SHOW CURRENT**
+Show current page in menu or not. Defaults vary by menu type. 
+
+**OPTIONS**
+These are passed to the ListBuilder. Allows to set CSS classes etc.
+
+## cat_submenu
 
 Template markup: `{cat_submenu(n)}` (where `n` is the page number of the parent page)
 
-Creates a submenu of children of page `<PAGE_ID>`. The parent page itself is not in the menu. 
-The optional `<DEPTH>` allows to restrict the recursion depth.
+* Creates a submenu of children of page `<PAGE_ID>`
+* The parent page itself is **not** in the menu by default. (Set third param to `true` to show the current page. Example: `{cat_submenu(NULL,NULL,true)}`)
+* The optional `<DEPTH>` allows to restrict the recursion depth
 
 `<DEPTH>` may be a **number**, which means an **absolute depth**. This means, if the level of the given page is '3', and the given depth is '4', exactly one level is shown.
 
 `<DEPTH>` can also be **relative**, for example, '+3'. This means, the depth is always "level of given page PLUS n". (Where n is 3 in this example.)
 
-### cat_siblingsmenu( _Integer_ `<PAGE_ID>` )
+### cat_siblingsmenu
 
 Template markup: `{cat_siblingsmenu(n)}` (where `n` is the page number of the page)
 
-Creates a menu of siblings of the given `<PAGE_ID>`, including the page itself.
+* Creates a menu of siblings of the given `<PAGE_ID>`
+* Includes the current page by default
+* The optional `<DEPTH>` is ignored
+
+### cat_breadcrumb
+
+Template markup: `{cat_breadcrumb(n)}` (where `n` is the page number of the page)
+
+* Creates a trail menu ('path') that includes the complete path from `<PAGE_ID>` to root
+* Includes the current page by default
+* The optional `<DEPTH>` is ignored
 
 ### OPTIONS
 
