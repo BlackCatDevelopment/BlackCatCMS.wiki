@@ -54,7 +54,7 @@ Template markup: `{cat_breadcrumb(n)}` (where `n` is the page number of the page
 
 * Creates a trail menu ('path') that includes the complete path from `<PAGE_ID>` to root
 * Includes the current page by default
-* The optional `<DEPTH>` is ignored
+* `<DEPTH>` is the number of levels to show, calculated from **deepest** level (normally, the page itself)
 
 ### OPTIONS
 
