@@ -28,9 +28,32 @@ Show current page in menu or not. Defaults vary by menu type.
 
 These are passed to the ListBuilder. Allows to set CSS classes etc.
 
+### Menu tree
+
+This is an example page tree to show what you get using the markups below.
+
+Let's assume we have a menu tree like this:
+
+    + Page1
+    + Page2
+      + Page2Child1
+        + Page2Child1Child1
+        + Page2Child1Child2
+          + Page2Child1Child2Child1
+
+Current page in all cases is `Page2Child1Child2Child1`
+
 ### cat_submenu
 
 Template markup: `{cat_submenu(n)}` (where `n` is the page number of the parent page)
+
+Visible menu tree:
+
+    + Page2
+      + Page2Child1
+        + Page2Child1Child1
+        + Page2Child1Child2
+          + Page2Child1Child2Child1
 
 * Creates a submenu of children of page `<PAGE_ID>`
 * The parent page itself is **not** in the menu by default. (Set third param to `true` to show the current page. Example: `{cat_submenu(NULL,NULL,true)}`)
@@ -44,6 +67,12 @@ Template markup: `{cat_submenu(n)}` (where `n` is the page number of the parent 
 
 Template markup: `{cat_siblingsmenu(n)}` (where `n` is the page number of the page)
 
+Visible menu tree: 
+
+_empty_
+
+(The page `Page2Child1Child2Child1` does not have any siblings)
+
 * Creates a menu of siblings of the given `<PAGE_ID>`
 * Includes the current page by default
 * The optional `<DEPTH>` is ignored
@@ -51,6 +80,14 @@ Template markup: `{cat_siblingsmenu(n)}` (where `n` is the page number of the pa
 ### cat_breadcrumb
 
 Template markup: `{cat_breadcrumb(n)}` (where `n` is the page number of the page)
+
+Visible menu tree: 
+
+    + Page2
+      + Page2Child1
+        + Page2Child1Child1
+        + Page2Child1Child2
+          + Page2Child1Child2Child1
 
 * Creates a trail menu ('path') that includes the complete path from `<PAGE_ID>` to root
 * Includes the current page by default
