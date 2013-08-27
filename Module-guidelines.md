@@ -15,7 +15,7 @@ Any PHP file MUST include the `class.secure.php`. This will protect the file fro
 If you need a file to be allowed to include the `config.php` directly, you can use the `sec_register_file()` method of the Addons Helper class on installation. But please use this option carefully!
 
 Code: 
-
+```php
 if (defined('CAT_PATH')) {	
 	include(CAT_PATH.'/framework/class.secure.php'); 
 } else {
@@ -31,7 +31,7 @@ if (defined('CAT_PATH')) {
 		trigger_error(sprintf("[ <b>%s</b> ] Can't include class.secure.php!", $_SERVER['SCRIPT_NAME']), E_USER_ERROR);
 	}
 }
-
+```
 ## Use Validate helper to sanitize form input
 
 To improve security, modules MAY use the Validate helper class to sanitize/validate user input. If you decide to not use this class, you need to create your own form data validation. **Using unvalidated form data is NEVER allowed!**
