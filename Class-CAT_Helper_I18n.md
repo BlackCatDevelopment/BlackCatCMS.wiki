@@ -20,7 +20,7 @@ The first param is the name of the language file, complete with suffix. The othe
 
 Example:
 
-    $admin->lang->addFile(LANGUAGE.'.php',sanitize_path(CAT_PATH.'/modules/'.WYSIWYG_EDITOR.'/languages'));
+    $backend->lang()->addFile(LANGUAGE.'.php',sanitize_path(CAT_PATH.'/modules/'.WYSIWYG_EDITOR.'/languages'));
 
 This one is taken from the WYSIWYG-Admin tool. It is used to load the language file of the currently used WYSIWYG editor. As that file is outside the default paths (not located in <CORE>/languages and not in the current module path), the path is given as second param.
 
