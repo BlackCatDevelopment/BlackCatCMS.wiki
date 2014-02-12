@@ -71,8 +71,6 @@ The definitions are made as a multidimensional array with name `$mod_headers`.
     			array(
     				'core'			=> true,
     				'ui'			=> true,
-    				'ui-components'	=> array ( 'widget' , 'mouse', 'position' , 'resizable' , 'sortable' , 'menu' , 'autocomplete' , 'button' , 'dialog' , 'tabs' ),
-    				'ui-effects'	=> array ( 'fade' ),
     				'all'			=> array ( 'jquery.highlight', 'jquery.cookies', 'tag-it', 'jquery.form' , 'jquery.livesearch' , 'jquery.smarttruncation' )
     			)
     		),
@@ -107,7 +105,7 @@ There are only two valid values expected as the first level keys: **backend** an
     List of (additional) JavaScript files
 * jquery  
     _multidimensional Array_  
-    Allows to load the jQuery Core, the jQuery UI Core, an UI Theme, and UI effects. Please note that the correct order of the components is important. (Example: "dialog" requires "widget" and "mouse" to be loaded first.) The module author is responsible for a complete and correctly ordered list.
+    Allows to load the jQuery Core, the jQuery UI, and an UI Theme. UI includes all widgets and effects.
 * meta  
     _Array_  
     List of META tags; used "as is", so set the complete HTML here!
