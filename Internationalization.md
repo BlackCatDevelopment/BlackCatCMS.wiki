@@ -17,23 +17,23 @@ In your language file (here: DE.php):
 
 ## Using the new Lang Helper in JavaScripts
 
-We also provide a small jQuery Plugin that allows to use the language strings defined in your language files in your JavaScripts, too. The JS is located in `./modules/lib_jquery/plugins/leptranslate`. To use it, just add it to your header.inc.php.
+We also provide a small jQuery Plugin that allows to use the language strings defined in your language files in your JavaScripts, too. The JS is located in `./modules/lib_jquery/plugins/cattranslate`. To use it, just add it to your header.inc.php.
 
 **Example:** 
 
     $mod_headers = array(
         'backend' => array(
             'js' => array(
-                '/modules/lib_jquery/plugins/leptranslate/leptranslate.js',
+                '/modules/lib_jquery/plugins/cattranslate/cattranslate.js',
             ),
         ),
     );
 
-Now, you can use the leptranslate() JavaScript method to get any string located in the global language files, just as the strings located in the current module.
+Now, you can use the `cattranslate()` JavaScript method to get any string located in the global language files, just as the strings located in the current module.
 
 **Syntax:**
 
-    leptranslate( string, elem, attributes, module );
+    cattranslate( string, elem, attributes, module );
 
 * string  
     The original string
