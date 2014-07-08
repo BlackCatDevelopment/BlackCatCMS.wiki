@@ -1,1 +1,1 @@
-* Droplets
+* [Droplets](https://github.com/webbird/BlackCatCMS/wiki/Module-changes:-Droplets-module)
