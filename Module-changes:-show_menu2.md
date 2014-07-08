@@ -1,0 +1,1 @@
+We ship version 4.9.6 originally written for WB and ported to LEPTON. The original SM2 module for WB may work either, but we recommend to use this version as we are sure it works. ;)
