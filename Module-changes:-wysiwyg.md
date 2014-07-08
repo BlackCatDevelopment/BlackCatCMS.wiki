@@ -1,0 +1,1 @@
+The most important change in the wysiwyg module is support for WYSIWYG Admin. The original module _may_ work, but you cannot use the WYSIWYG Admin to configure your editor then.
