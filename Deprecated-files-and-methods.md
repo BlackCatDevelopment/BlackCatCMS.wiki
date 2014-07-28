@@ -2,7 +2,9 @@ We have moved a lot of methods to their own classes, but left the old ones for b
 
 Also, we have removed some files that cannot be used anymore.
 
-# Removed settings
+# Version 1.0
+
+## Removed settings
 
 These are keys in the `settings` table we do not use anymore.
 
@@ -12,7 +14,7 @@ These are keys in the `settings` table we do not use anymore.
     In both cases, the settings key name is misleading.  
     ---> we use `upload_allowed` instead, which can be a list of suffixes or mime types and contains a **whitelist**
 
-# Removed files
+## Removed files
 
 * **./framework/addon.precheck.inc.php**  
     ---> use `CAT_Helper_Addons` instead
@@ -23,7 +25,7 @@ These are keys in the `settings` table we do not use anymore.
 * **./backend/interface/er_levels.php**  
     ---> Error levels are defined in initialize.php; use `CAT_Registry::get('ER_LEVELS','array')` to retrieve the list 
 
-# Removed methods
+## Removed methods
 
 * **register_frontend_modfiles()**  
     Use [get_page_headers()](https://github.com/webbird/LEPTON_2_BlackCat/wiki/get_page_headers) without any params to replace all calls with only one
@@ -41,3 +43,17 @@ These are keys in the `settings` table we do not use anymore.
     Not used anymore (was used by admins/media/index.php)
 * **get_subs()**  
     Moved to CAT_Helper_Page, but private there; used only internally
+
+# Version 1.1 (not available yet)
+
+## Removed methods
+
+The methods are still available for backward compatibility, but should be replaced. Some do no longer do anything.
+
+* **edit_module_css()**  
+  Use `CAT_Helper_Addons::getEditModuleCSSForm($mod_dir,true)` instead
+* **toggle_css_file()**
+* **get_module_language_file()**
+* **include_module_css()**
+* **requires_module_js()**
+* **requires_module_body_js()**
