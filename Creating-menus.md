@@ -101,6 +101,8 @@ If you need to change any options, for example, the CSS class for the current it
 
 Currently supported options are:
 
+* list-class  
+    CSS class for the list itself, i.e. the <ul>
 * first   
     CSS class for the first item 
 * last   
