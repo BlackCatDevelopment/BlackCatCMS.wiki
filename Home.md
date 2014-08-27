@@ -1,4 +1,6 @@
-Welcome to the LEPTON_2_BlackCat wiki!
+Welcome to the BlackCat CMS wiki!
+
+For a Wiki in German language, please visit http://wiki.blackcat-cms.org
 
 **We need you!**
 
