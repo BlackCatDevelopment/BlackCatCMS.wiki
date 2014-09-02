@@ -41,7 +41,7 @@ if (defined('WB_PATH')) {
     elseif (defined('LEPTON_PATH')) include(LEPTON_PATH.'/framework/class.secure.php');
 }
 else {
-$root = "../";
+    $root = "../";
     $level = 1;
     while (($level < 10) && (!file_exists($root.'/framework/class.secure.php'))) {
         $root .= "../";
