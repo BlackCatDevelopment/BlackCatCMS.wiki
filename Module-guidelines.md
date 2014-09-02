@@ -35,7 +35,7 @@ if (defined('CAT_PATH')) {
 
 If you need to be compatible with Website Baker, use this code:
 
-```
+```php
 if (defined('WB_PATH')) {
     if (defined('CAT_PATH')) include(CAT_PATH.'/framework/class.secure.php');
     elseif (defined('LEPTON_PATH')) include(LEPTON_PATH.'/framework/class.secure.php');
