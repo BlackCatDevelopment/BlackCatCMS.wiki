@@ -14,11 +14,7 @@ without the `<?php ?>`. So, just add `{}` to the function call and remove `<?php
         "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
     <html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
     <head>
-	<meta http-equiv="Content-Type" content="text/html; charset={$DEFAULT_CHARSET}" />
-	<meta name="description" content="{page_description()}" />
-	<meta name="keywords" content="{page_keywords()}" />
 	{get_page_headers()}
-	<title>{page_title()}</title>
     </head>
 
 ## Default frontend login form
